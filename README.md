@@ -1,179 +1,103 @@
-# Hi there! 👋 I'm Zeyad Ahmed
+<h1 align="center">Hi, I'm Zeyad Ahmed 👋</h1>
+<h3 align="center">AI Engineer | Generative AI & LLM Systems | RAG & Multi-Agent Architectures</h3>
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=true&width=600&height=100&lines=AI+%26+Data+Science+Engineer;Machine+Learning+Enthusiast;Transforming+Data+into+Insights" alt="Typing SVG" />
-</div>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Zeyad-Ahmed-Mostaga&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/Zeyad-Ahmed-Mostaga?label=Followers&style=social" alt="GitHub Followers" />
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/zeyad-ahmed-ab9595250"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:ziada00700@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <img src="https://img.shields.io/badge/Cairo,%20Egypt-1DA1F2?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+</p>
 
 ---
 
-## 🎯 Professional Summary
+### 🚀 About Me
 
-<img align="right" alt="Coding" width="400" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+I'm an **AI Engineer** specializing in **Generative AI** and **Large Language Model (LLM)** systems, with a strong foundation in classical ML and deep learning. I build:
 
-🚀 **Passionate AI Engineer** with expertise in Machine Learning, Deep Learning, and Data Science  
-📊 **Data-Driven Problem Solver** specializing in extracting actionable insights from complex datasets  
-🎓 **Continuous Learner** committed to staying at the forefront of AI innovation  
-💡 **Innovation-Focused** with experience in developing scalable ML solutions
+- 🔗 **RAG pipelines** — retrieval, reranking, and evaluation at production quality
+- 🤖 **Multi-agent LLM systems** using LangChain & LangGraph
+- ⚙️ **Production-ready APIs** with FastAPI + Docker
+- 🎯 **Fine-tuned transformers** using LoRA/PEFT for efficient adaptation
+- 📊 **End-to-end ML pipelines** — from raw data to deployed dashboards
 
-### 🎯 Current Focus
-- 🔬 Exploring advanced NLP and Computer Vision techniques
-- 🤖 Building end-to-end ML pipelines and MLOps workflows  
-- 📈 Developing predictive models for business intelligence
-- 🌐 Contributing to open-source AI projects
+Currently teaching **1,200+ students** as an AI Instructor, translating advanced GenAI concepts into hands-on, practical courses.
 
 ---
 
-## 🛠️ Technical Arsenal
+### 🛠️ Tech Stack
 
-### Programming Languages
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash"/>
-</div>
+**AI / ML**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-025E73?style=flat-square)
 
-### Machine Learning & AI
-<div align="center">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn"/>
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-</div>
+**Generative AI**
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
+![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
-### Data Science & Analytics
-<div align="center">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"/>
-  <img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=seaborn&logoColor=white" alt="Seaborn"/>
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly"/>
-</div>
+**Backend & Deployment**
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-### Computer Vision & NLP
-<div align="center">
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
-  <img src="https://img.shields.io/badge/NLTK-85C1E9?style=for-the-badge&logo=nltk&logoColor=white" alt="NLTK"/>
-  <img src="https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white" alt="spaCy"/>
-</div>
-
-### Cloud & DevOps
-<div align="center">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow"/>
-</div>
+**Automation & Data**
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
 ---
 
-## 🏆 Professional Certifications
+### 🔥 Featured Projects
 
-<details open>
-<summary><b>🎓 Click to view all certifications</b></summary>
+#### 🐾 [VetVision AI — Multi-Agent Veterinary Decision Support Platform](https://github.com/Zeyad-Ahmed-Mostaga)
+Dual-agent LangGraph platform with a 6-step RAG pipeline (HyDE, Jina v3, Cohere rerank) reaching **0.9815 MRR** across 4 veterinary knowledge bases. Features fault-tolerant hybrid Qdrant architecture, audit-safe EHR system, and bilingual (Arabic RTL + English) PDF report generation with real-time SSE streaming.
+`LangGraph` `LangChain` `Qdrant` `FastAPI` `Docker` `Playwright`
 
-| Certification | Issuing Organization | Badge |
-|:-------------:|:-------------------:|:-----:|
-| **IBM Data Scientist Professional** | IBM | <img src="https://img.shields.io/badge/IBM-052FAD?style=flat-square&logo=ibm&logoColor=white"/> |
-| **Digital Egypt Pioneers Initiative (DEPI)** | Ministry of Communications & IT | <img src="https://img.shields.io/badge/DEPI-Egypt-FFDD00?style=flat-square&logoColor=black"/> |
-| **Associate Data Scientist in Python** | DataCamp | <img src="https://img.shields.io/badge/DataCamp-05192D?style=flat-square&logo=datacamp&logoColor=65FFAA"/> |
-| **Machine Learning Specialization** | DeepLearning.AI | <img src="https://img.shields.io/badge/DeepLearning.AI-FF6F61?style=flat-square&logo=deeplearning-dot-ai&logoColor=white"/> |
-| **Deep Learning Specialization** | DeepLearning.AI | <img src="https://img.shields.io/badge/DeepLearning.AI-072AC8?style=flat-square&logo=deeplearning-dot-ai&logoColor=white"/> |
-| **Data Analyst with Python** | DataCamp | <img src="https://img.shields.io/badge/DataCamp-05192D?style=flat-square&logo=datacamp&logoColor=65FFAA"/> |
+#### 💬 AI Agent for Customer Service Automation
+Multi-agent LLM system automating customer service, order management, and appointment scheduling via WhatsApp Business API, orchestrated with n8n.
+`LangChain` `LangGraph` `n8n` `WhatsApp Business API`
 
-</details>
+#### 📝 [Arabic Text Summarization — Fine-Tuned T5Gemma with LoRA](https://github.com/Zeyad-Ahmed-Mostaga)
+Fine-tuned T5Gemma-2-270M using LoRA (0.75% of parameters) achieving **+82% relative ROUGE improvement** over zero-shot baseline.
+`PyTorch` `LoRA/PEFT` `HuggingFace Transformers`
 
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Zeyad-Ahmed-Mostaga&show_icons=true&theme=algolia&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Zeyad-Ahmed-Mostaga&layout=compact&langs_count=8&theme=algolia&hide_border=true"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Zeyad-Ahmed-Mostaga&theme=algolia&hide_border=true" alt="GitHub Streak"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Zeyad-Ahmed-Mostaga&theme=react-dark&hide_border=true" alt="Contribution Graph"/>
-</div>
+#### 📉 [Customer Churn Prediction & Analysis](https://github.com/Zeyad-Ahmed-Mostaga)
+End-to-end churn pipeline with PySpark + SMOTEENN, achieving **96.4% accuracy / 86.2% F1** with XGBoost, deployed via an interactive Streamlit dashboard.
+`PySpark` `XGBoost` `LightGBM` `Streamlit`
 
 ---
 
-## 🎯 Featured Projects
+### 💼 Experience
 
-<div align="center">
-  
-| Project | Description | Technologies | Status |
-|---------|------------|-------------|--------|
-| 🤖 **AI Chatbot** | Intelligent conversational AI | Python, NLP, Transformers | ✅ Complete |
-| 📈 **Stock Predictor** | ML-based stock price prediction | Python, LSTM, TensorFlow | 🚧 In Progress |
-| 🎭 **Sentiment Analyzer** | Real-time sentiment analysis | Python, BERT, FastAPI | ✅ Complete |
-| 🖼️ **Image Classifier** | Computer vision classification | Python, CNN, PyTorch | ✅ Complete |
-
-</div>
+**AI Instructor — EasyT.online** *(Sep 2025 – Jan 2026)*
+Designed and delivered 3 GenAI/LLM courses to 1,291+ learners (ratings: 5.0, 4.8, 4.8), covering RAG, agentic workflows, and AI automation with n8n.
 
 ---
 
-## 📈 Contribution Activity
+### 🎓 Education
+**B.Sc. in Computers and Artificial Intelligence** — Beni-Suef National University *(2022 – 2026)*
+GPA: 3.58/4.0 — Ranked 3rd in department
 
-```text
-🌟 Total Contributions: 500+
-🔥 Current Streak: 25 days
-📊 Avg Commits/Day: 3-5
-🎯 Focus Areas: ML Models (40%), Data Analysis (35%), Documentation (25%)
-```
-
----
-
-## 🌐 Let's Connect!
-
-<div align="center">
-  
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ziada00700@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zeyad-ahmed-ab9595250/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zeyad-Ahmed-Mostaga)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](#)
-
-</div>
+### 📜 Certifications
+- Deep Learning Specialization — DeepLearning.AI
+- Machine Learning Specialization — DeepLearning.AI
+- AI & Data Science — Digital Egypt Pioneers Initiative (DEPI)
 
 ---
 
-## 💡 Latest Blog Posts & Insights
+### 📈 GitHub Stats
 
-<!-- BLOG-POST-LIST:START -->
-- 🚀 **"The Future of AI in Healthcare"** - Exploring ML applications in medical diagnosis
-- 📊 **"Data Preprocessing Techniques That Matter"** - Best practices for clean datasets  
-- 🤖 **"Building Production-Ready ML Models"** - From prototype to deployment
-- 🔍 **"Computer Vision in Real-World Applications"** - Case studies and implementations
-<!-- BLOG-POST-LIST:END -->
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Zeyad-Ahmed-Mostaga&show_icons=true&theme=radical" width="48%"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Zeyad-Ahmed-Mostaga&theme=radical" width="48%"/>
+</p>
 
 ---
 
-## 🎵 Fun Facts About Me
-
-- 🧠 I believe **"Data is the new oil, but insights are the refined fuel"**
-- 🌱 Currently exploring **Quantum Machine Learning** and **MLOps**
-- ⚡ I can debug code faster with coffee ☕
-- 🎯 Always excited to collaborate on innovative AI projects
-- 📚 Love sharing knowledge through mentoring and technical writing
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&text=Thanks%20for%20visiting!&fontSize=16&fontAlignY=65&desc=Let's%20build%20the%20future%20with%20AI&descAlignY=51&descAlign=center"/>
-</div>
-
-<div align="center">
-  <i>"Turning data into intelligence, one algorithm at a time"</i>
-  <br><br>
-  <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="200"/>
-</div>
+<p align="center">📫 Reach me at <b>ziada00700@gmail.com</b></p>
