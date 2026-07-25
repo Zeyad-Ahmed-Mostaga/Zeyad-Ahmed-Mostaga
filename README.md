@@ -1,276 +1,443 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=250&section=header&text=Zeyad%20Ahmed&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer%20%7C%20GenAI%20%26%20LLM%20Systems%20%7C%20RAG%20Architect&descAlignY=55&descSize=20"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0080,50:7928CA,100:00D9FF&height=220&section=header&text=ZEYAD%20AHMED&fontSize=68&fontColor=ffffff&animation=twinkling&fontAlignY=32&desc=AI%20Engineer%20%E2%80%A2%20GenAI%20and%20LLM%20Systems%20%E2%80%A2%20RAG%20Architect&descAlignY=54&descSize=18"/>
 
-<a href="https://www.linkedin.com/in/zeyad-ahmed-ab9595250">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:ziada00700@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/Zeyad-Ahmed-Mostaga">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<img src="https://img.shields.io/badge/Cairo,%20Egypt-1DA1F2?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=700&color=FF0080&background=00000000&center=true&vCenter=true&width=900&height=45&lines=%F0%9F%94%97+Building+RAG+Pipelines+%26+Multi-Agent+LLM+Systems;%F0%9F%A7%A0+Fine-Tuning+Transformers+with+LoRA+%2F+PEFT;%E2%9A%A1+Turning+GenAI+Research+into+Production+APIs;%F0%9F%8E%93+Teaching+1%2C200%2B+Students+Generative+AI"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2A5298&center=true&vCenter=true&width=650&lines=Building+RAG+Pipelines+%26+Multi-Agent+LLM+Systems;Fine-Tuning+Transformers+with+LoRA%2FPEFT;Turning+GenAI+Research+into+Production+APIs;Teaching+1%2C200%2B+Students+Generative+AI"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e3c72,100:2a5298&height=3&width=1000"/>
-
-## 🧠 About Me
-
-```yaml
-name: Zeyad Ahmed
-role: AI Engineer — Generative AI & LLM Systems
-focus:
-  - Retrieval-Augmented Generation (RAG) Pipelines
-  - Multi-Agent LLM Orchestration (LangChain / LangGraph)
-  - Fine-Tuning Transformers (LoRA / PEFT)
-  - Production-Ready AI APIs (FastAPI / Docker)
-currently:
-  - 🎓 Teaching 1,200+ students Generative AI @ EasyT.online
-  - 🏗️ Building multi-agent AI platforms for real-world domains
-  - 📚 Finishing B.Sc. in AI & Data Science (Beni-Suef National University)
-fun_fact: I turn "it works on my machine" into "it works in production" 🚀
-```
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e3c72,100:2a5298&height=3&width=1000"/>
-
-## 🛠️ Tech Arsenal
-
-<div align="center">
-
-**AI / ML Core**
-<br/>
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn" />
-
-**Generative AI & LLM Ecosystem**
-<br/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ChromaDB-16A085?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Cohere-39594D?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-
-**Backend & Deployment**
-<br/>
-<img src="https://skillicons.dev/icons?i=fastapi,docker,git,sqlite,nginx" />
-
-**Automation & Data**
-<br/>
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
-<img src="https://skillicons.dev/icons?i=streamlit" />
-<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/XGBoost-025E73?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e3c72,100:2a5298&height=3&width=1000"/>
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ⚖️ [Egyptian Smart Legal Advisor](https://github.com/Zeyad-Ahmed-Mostaga/egyptian-law-assistant)
-
-**AI-powered legal consultation system** grounded in official Egyptian legal documents (Constitution, Civil Law, Criminal Procedures Law), built on a full RAG pipeline with real-time streaming.
-
-`FastAPI` `LangChain` `Cohere` `Groq LLaMA 3.3 70B` `ChromaDB`
-
-- 🔍 Cohere `embed-multilingual-v3.0` + `rerank-v3.0` for precise multilingual retrieval
-- ⚡ Groq LLaMA 3.3 70B streaming answers via **Server-Sent Events**
-- 🇪🇬 Full Arabic RTL support with `arabic-reshaper` + `python-bidi`
-- 📚 Source-cited answers pulled from real legal PDFs (Constitution, Civil & Criminal Law)
-- 🎨 Zero-dependency vanilla JS frontend, navy/gold legal-themed UI
-
-<details>
-<summary>🏗️ <b>View Architecture</b></summary>
-
-```
-User Browser (HTML/CSS/JS)
-        ↕ HTTP/SSE
-   FastAPI Backend
-        ↕
-Question → normalize_arabic
-        ↓
-   Cohere Embed (query)
-        ↓
-ChromaDB (top-10 retrieve)
-        ↓
-  Cohere Rerank (top-4)
-        ↓
-Groq LLaMA 3.3 70B (stream)
-        ↓
- Streamed Answer + Sources
-```
-</details>
-
-<details>
-<summary>⚙️ <b>Key Config</b></summary>
-
-| Parameter | Value |
-|---|---|
-| Chunk Size | 800 tokens |
-| Chunk Overlap | 150 tokens |
-| Top-K Retrieve | 10 |
-| Top-N Rerank | 4 |
-| Temperature | 0.2 |
-| Max Tokens | 2048 |
-
-</details>
-
-📎 [**View Repository →**](https://github.com/Zeyad-Ahmed-Mostaga/egyptian-law-assistant)
-
-</td>
-<td width="50%" valign="top">
-
-### 🐾 VetVision AI — Multi-Agent Veterinary Platform
-
-**Dual-agent LangGraph platform** giving Egyptian vets & pet owners evidence-grounded answers via a 6-step RAG pipeline.
-
-`LangGraph` `LangChain` `Qdrant` `FastAPI` `Docker` `Playwright`
-
-- 🤖 ReAct agent w/ LLM failover (OpenRouter → Gemini) + Router→Tools clinical copilot
-- 🎯 **0.9815 MRR** across 4 veterinary knowledge bases (HyDE + Jina v3 + Cohere rerank)
-- 🗄️ Fault-tolerant hybrid Qdrant (cloud-primary / local-disk fallback)
-- 🏥 Audit-safe EHR system with collision-checked Animal IDs
-- 🌍 Bilingual (Arabic RTL + English) PDF reports via SSE streaming
-
-📎 [**View Repository →**](https://github.com/Zeyad-Ahmed-Mostaga)
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 💬 AI Agent for Customer Service Automation
-
-**Multi-agent LLM system** automating customer service, orders & scheduling via WhatsApp Business API.
-
-`LangChain` `LangGraph` `n8n` `WhatsApp Business API`
-
-- 🔄 End-to-end automation for order processing & confirmations
-- 📅 Automated appointment scheduling with calendar updates
-- 🧩 n8n workflows orchestrating the full customer journey
-
-</td>
-<td width="50%" valign="top">
-
-### 📝 Arabic Text Summarization — T5Gemma + LoRA
-
-**Fine-tuned Google's T5Gemma-2-270M** for Arabic summarization using parameter-efficient tuning.
-
-`PyTorch` `LoRA/PEFT` `HuggingFace`
-
-- ⚡ Trained only **0.75%** of parameters (~5.9M) on a single T4 GPU
-- 📈 **+82% relative ROUGE-1/L improvement** over zero-shot baseline
-- ✅ Validated via BERTScore + human evaluation
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 📉 Customer Churn Prediction & Analysis
-
-**End-to-end churn pipeline** with PySpark + SMOTEENN preprocessing and multi-model benchmarking.
-
-`PySpark` `XGBoost` `LightGBM` `Streamlit`
-
-- 🏆 XGBoost: **96.4% accuracy / 86.2% F1-score**
-- 📊 Interactive Streamlit dashboard for real-time predictions
-- 📉 Full EDA + visualization with Matplotlib, Seaborn, Plotly
-
-</td>
-<td width="50%" valign="top">
-
-### 🎓 AI Instructor @ EasyT.online
-
-Designed & delivered **3 Generative AI courses** to 1,291+ learners.
-
-`RAG` `Agentic Workflows` `n8n` `Prompt Engineering`
-
-- ⭐ Ratings: 5.0 / 4.8 / 4.8
-- 📚 Project-based curriculum for LangChain, LLMs & AI Automation Agents
-- 🛠️ Hands-on modules translating advanced GenAI theory into practice
-
-</td>
-</tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e3c72,100:2a5298&height=3&width=1000"/>
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Zeyad-Ahmed-Mostaga&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Zeyad-Ahmed-Mostaga&theme=tokyonight&hide_border=true"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zeyad-Ahmed-Mostaga&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Zeyad-Ahmed-Mostaga&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e3c72,100:2a5298&height=3&width=1000"/>
-
-## 🎓 Education & Certifications
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🏛️ B.Sc. in Computers & Artificial Intelligence**
-Beni-Suef National University *(2022 – 2026)*
-- Major: AI & Data Science
-- GPA: 3.58/4.0 — 🥉 Ranked 3rd in department
-
-</td>
-<td width="50%" valign="top">
-
-**📜 Certifications**
-- ✅ Deep Learning Specialization — DeepLearning.AI
-- ✅ Machine Learning Specialization — DeepLearning.AI
-- ✅ AI & Data Science — Digital Egypt Pioneers Initiative
-- ✅ Generative AI with LLMs / NLP in TensorFlow
-
-</td>
-</tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e3c72,100:2a5298&height=3&width=1000"/>
-
-<div align="center">
-
-## 📫 Let's Connect
-
-<a href="https://www.linkedin.com/in/zeyad-ahmed-ab9595250">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:ziada00700@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<a href="https://www.linkedin.com/in/zeyad-ahmed-ab9595250"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2"/></a>
+<a href="mailto:ziada00700@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335"/></a>
+<a href="https://github.com/Zeyad-Ahmed-Mostaga"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/Cairo-Egypt-FF0080?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=7928CA"/>
+<img src="https://komarev.com/ghpvc/?username=Zeyad-Ahmed-Mostaga&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS"/>
 
 <br/><br/>
 
-⭐ **"Building AI systems that don't just demo well — they ship well."**
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=120&section=footer"/>
+</div>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF0080,100:7928CA&height=48&section=header&text=%F0%9F%A7%A0%20%20ABOUT%20ME&fontSize=26&fontColor=ffffff&fontAlignY=58&fontAlign=25"/>
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+```python
+class ZeyadAhmed:
+    def __init__(self):
+        self.role     = "AI Engineer"
+        self.domain   = ["Generative AI", "LLM Systems"]
+        self.location = "Cairo, Egypt 🇪🇬"
+
+    def specialties(self):
+        return {
+            "🔗 RAG":       ["HyDE", "Rerank", "Hybrid Search"],
+            "🤖 Agents":    ["LangGraph", "Multi-Agent", "ReAct"],
+            "🧬 Fine-Tune": ["LoRA", "PEFT", "QLoRA"],
+            "🚀 Deploy":    ["FastAPI", "Docker", "SSE Stream"],
+        }
+
+    def currently(self):
+        return [
+            "🎓 Teaching 1,291+ students GenAI",
+            "🏗️ Shipping multi-agent AI platforms",
+            "📚 B.Sc. AI & Data Science (2026)",
+        ]
+
+    def motto(self):
+        return "Ship AI that survives production. 🚀"
+```
+
+</td>
+<td width="40%" valign="top">
+
+<div align="center">
+
+### 📊 By The Numbers
+
+<img src="https://img.shields.io/badge/Students_Taught-1,291+-FF0080?style=for-the-badge&labelColor=1a1b27"/>
+<img src="https://img.shields.io/badge/Course_Rating-4.87★-FFD700?style=for-the-badge&labelColor=1a1b27"/>
+<img src="https://img.shields.io/badge/Best_RAG_MRR-0.9815-00D9FF?style=for-the-badge&labelColor=1a1b27"/>
+<img src="https://img.shields.io/badge/ROUGE_Gain-+82%25-7928CA?style=for-the-badge&labelColor=1a1b27"/>
+<img src="https://img.shields.io/badge/Churn_Accuracy-96.4%25-39D353?style=for-the-badge&labelColor=1a1b27"/>
+<img src="https://img.shields.io/badge/GPA-3.58_/_4.0-FF6B00?style=for-the-badge&labelColor=1a1b27"/>
+
+<br/><br/>
+
+<img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="200"/>
+
+</div>
+
+</td>
+</tr>
+</table>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7928CA,100:00D9FF&height=48&section=header&text=%E2%9A%99%EF%B8%8F%20%20TECH%20ARSENAL&fontSize=26&fontColor=ffffff&fontAlignY=58&fontAlign=28"/>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/🧠_AI_&_ML_CORE-FF0080?style=for-the-badge&labelColor=1a1b27"/>
+
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/✨_GENERATIVE_AI_STACK-7928CA?style=for-the-badge&labelColor=1a1b27"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/LangGraph-FF6B6B?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/ChromaDB-16A085?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cohere-39594D?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
+<img src="https://img.shields.io/badge/LoRA_/_PEFT-FF0080?style=for-the-badge&logoColor=white"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/🚀_BACKEND_&_DEPLOYMENT-00D9FF?style=for-the-badge&labelColor=1a1b27"/>
+
+<img src="https://skillicons.dev/icons?i=fastapi,docker,nginx,git,sqlite,postgres&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/📊_DATA_&_AUTOMATION-39D353?style=for-the-badge&labelColor=1a1b27"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
+<img src="https://img.shields.io/badge/XGBoost-025E73?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/LightGBM-9ACD32?style=for-the-badge&logoColor=black"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
+
+</div>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF0080,50:7928CA,100:00D9FF&height=48&section=header&text=%F0%9F%94%A5%20%20FEATURED%20PROJECTS&fontSize=26&fontColor=ffffff&fontAlignY=58&fontAlign=32"/>
+
+<br/>
+
+<!-- ══════════ PROJECT 1 ══════════ -->
+<div align="center">
+<img src="https://img.shields.io/badge/⚖️_EGYPTIAN_SMART_LEGAL_ADVISOR-1a1b27?style=for-the-badge&labelColor=FFD700&color=1a1b27"/>
+<br/>
+<img src="https://img.shields.io/badge/⭐_FLAGSHIP_PROJECT-FF0080?style=flat-square"/>
+<img src="https://img.shields.io/badge/Arabic_RTL-✓-00D9FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Real--Time_SSE-✓-39D353?style=flat-square"/>
+<img src="https://img.shields.io/badge/Source_Cited-✓-7928CA?style=flat-square"/>
+</div>
+
+<table>
+<tr>
+<td width="55%" valign="top">
+
+> 🏛️ **An AI legal consultant that actually cites the law.**
+> A full RAG system grounded in *official* Egyptian legal texts — the **2019 Constitution**, **Civil Law**, and **Criminal Procedures Law** — delivering streamed, source-attributed answers in Arabic.
+
+**⚡ What makes it sharp:**
+
+| Layer | Technology |
+|:--|:--|
+| 🔤 **Embeddings** | Cohere `embed-multilingual-v3.0` |
+| 🎯 **Reranking** | Cohere `rerank-multilingual-v3.0` |
+| 🧠 **Generation** | Groq **LLaMA 3.3 70B** |
+| 🗄️ **Vector DB** | ChromaDB (persistent) |
+| 🌐 **Backend** | FastAPI + Server-Sent Events |
+| 🇪🇬 **Arabic** | arabic-reshaper + python-bidi |
+| 🎨 **Frontend** | Vanilla JS — **zero dependencies** |
+
+<div align="center">
+
+[![Repo](https://img.shields.io/badge/VIEW_REPOSITORY-FF0080?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zeyad-Ahmed-Mostaga/egyptian-law-assistant)
+
+</div>
+
+</td>
+<td width="45%" valign="top">
+
+**🏗️ RAG Pipeline**
+
+```mermaid
+flowchart TD
+    A["👤 Arabic Question"] --> B["🔤 normalize_arabic"]
+    B --> C["🧬 Cohere Embed"]
+    C --> D["🗄️ ChromaDB<br/>top-10 retrieve"]
+    D --> E["🎯 Cohere Rerank<br/>top-4"]
+    E --> F["⚡ Groq LLaMA 3.3 70B"]
+    F --> G["📡 SSE Token Stream"]
+    G --> H["✅ Answer + Sources"]
+    style A fill:#FF0080,color:#fff
+    style F fill:#F55036,color:#fff
+    style H fill:#39D353,color:#000
+```
+
+<details>
+<summary><b>⚙️ Tuned Configuration</b></summary>
+
+| Param | Value |
+|:--|:--|
+| `CHUNK_SIZE` | 800 |
+| `CHUNK_OVERLAP` | 150 |
+| `TOP_K_RETRIEVE` | 10 |
+| `TOP_N_RERANK` | 4 |
+| `TEMPERATURE` | 0.2 |
+| `MAX_TOKENS` | 2048 |
+| **Indexed chunks** | **870** |
+
+</details>
+
+<details>
+<summary><b>📡 API Endpoints</b></summary>
+
+```http
+GET  /api/status    → system health + model info
+GET  /api/sources   → loaded legal documents
+POST /api/ask       → SSE stream (token|sources|time)
+```
+</details>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- ══════════ PROJECT 2 ══════════ -->
+<div align="center">
+<img src="https://img.shields.io/badge/🐾_VETVISION_AI-1a1b27?style=for-the-badge&labelColor=00D9FF&color=1a1b27"/>
+<br/>
+<img src="https://img.shields.io/badge/MRR-0.9815-39D353?style=flat-square"/>
+<img src="https://img.shields.io/badge/Dual--Agent-LangGraph-FF6B6B?style=flat-square"/>
+<img src="https://img.shields.io/badge/Bilingual-AR_%2B_EN-7928CA?style=flat-square"/>
+</div>
+
+<table>
+<tr>
+<td width="55%" valign="top">
+
+> 🩺 **Multi-agent veterinary decision-support platform** giving Egyptian vets and pet owners evidence-grounded clinical answers.
+
+- 🤖 **Dual agents** — ReAct agent w/ transparent LLM failover `OpenRouter → Gemini`, plus a `Router → Tools` clinical copilot
+- 🎯 **6-step RAG** — HyDE → Jina v3 retrieval → Cohere rerank-v3.5 → **0.9815 MRR** across 4 knowledge bases
+- 🛡️ **Fault-tolerant Qdrant** — cloud-primary / local-disk fallback with retry + graceful degradation
+- 🏥 **Audit-safe EHR** — SQLAlchemy, collision-checked Animal IDs, write-safety gated by doctor-intent detection
+- 📄 **3-phase bilingual PDF reports** — multi-query RAG + Tavily fallback + Pydantic-validated output, streamed over SSE with NGINX buffer-bypass
+
+</td>
+<td width="45%" valign="top">
+
+```mermaid
+flowchart LR
+    U["👤 User"] --> R{"🧭 Router"}
+    R -->|clinical| T["🛠️ Tools Copilot"]
+    R -->|general| A["🤖 ReAct Agent"]
+    A --> F["🔄 LLM Failover"]
+    T --> Q[("🗄️ Qdrant<br/>Hybrid")]
+    Q --> P["📄 PDF Report"]
+    style R fill:#7928CA,color:#fff
+    style Q fill:#DC244C,color:#fff
+    style P fill:#39D353,color:#000
+```
+
+<div align="center">
+
+`LangGraph` `Qdrant` `Docling` `Jina v3`
+`Cohere` `FastAPI` `Docker` `Playwright`
+
+</div>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- ══════════ PROJECTS 3 & 4 ══════════ -->
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+<img src="https://img.shields.io/badge/📝_ARABIC_SUMMARIZATION-1a1b27?style=for-the-badge&labelColor=FF6B00&color=1a1b27"/>
+<br/>
+<img src="https://img.shields.io/badge/ROUGE-+82%25-39D353?style=flat-square"/>
+<img src="https://img.shields.io/badge/Params_Trained-0.75%25-FF0080?style=flat-square"/>
+</div>
+
+> 🧬 Fine-tuned **Google T5Gemma-2-270M** for Arabic summarization on a **single T4 GPU**.
+
+```diff
++ LoRA rank targeting q,k,v,o_proj
++ Only 5.9M / 270M params trained (0.75%)
++ +82% relative ROUGE-1 & ROUGE-L
++ Validated: BERTScore + human eval
+```
+
+`PyTorch` `LoRA/PEFT` `Transformers` `Colab T4`
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+<img src="https://img.shields.io/badge/📉_CHURN_PREDICTION-1a1b27?style=for-the-badge&labelColor=39D353&color=1a1b27"/>
+<br/>
+<img src="https://img.shields.io/badge/Accuracy-96.4%25-00D9FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/F1-86.2%25-7928CA?style=flat-square"/>
+</div>
+
+> 📊 End-to-end churn pipeline with **PySpark + SMOTEENN**, benchmarked across 4 models.
+
+| Model | Accuracy | F1 |
+|:--|:--:|:--:|
+| 🥇 **XGBoost** | **96.4%** | **86.2%** |
+| 🥈 Gradient Boost | 94.1% | 82.7% |
+| 🥉 Random Forest | 92.8% | 80.3% |
+
+`PySpark` `XGBoost` `LightGBM` `Streamlit`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+<img src="https://img.shields.io/badge/💬_WHATSAPP_AI_AGENT-1a1b27?style=for-the-badge&labelColor=25D366&color=1a1b27"/>
+</div>
+
+> 🤖 Multi-agent LLM system automating **customer service, orders & scheduling** over WhatsApp Business API.
+
+- 🔄 n8n workflows for order processing + confirmations
+- 📅 Automated calendar sync & appointment booking
+- 🧩 LangGraph state machine per conversation
+
+`LangGraph` `n8n` `WhatsApp API`
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+<img src="https://img.shields.io/badge/🎓_AI_INSTRUCTOR-1a1b27?style=for-the-badge&labelColor=FFD700&color=1a1b27"/>
+</div>
+
+> 👨‍🏫 Built & delivered **3 GenAI courses** @ EasyT.online *(Sep 2025 – Jan 2026)*
+
+| Course | ⭐ Rating |
+|:--|:--:|
+| LangChain App Development | **5.0** |
+| Large Language Models | **4.8** |
+| AI Automation Agents | **4.8** |
+
+🎯 **1,291+ learners** • Project-based curriculum
+
+</td>
+</tr>
+</table>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,100:7928CA&height=48&section=header&text=%F0%9F%93%88%20%20GITHUB%20ANALYTICS&fontSize=26&fontColor=ffffff&fontAlignY=58&fontAlign=30"/>
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Zeyad-Ahmed-Mostaga&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF0080&icon_color=00D9FF&text_color=ffffff&count_private=true"/>
+<img height="170" src="https://streak-stats.demolab.com?user=Zeyad-Ahmed-Mostaga&theme=radical&hide_border=true&background=0D1117&ring=FF0080&fire=00D9FF&currStreakLabel=FF0080"/>
+
+<br/>
+
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zeyad-Ahmed-Mostaga&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF0080&text_color=ffffff&langs_count=8"/>
+<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Zeyad-Ahmed-Mostaga&theme=radical&utcOffset=2"/>
+
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=Zeyad-Ahmed-Mostaga&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Zeyad-Ahmed-Mostaga&bg_color=0D1117&color=FF0080&line=00D9FF&point=7928CA&area=true&hide_border=true"/>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zeyad-Ahmed-Mostaga/Zeyad-Ahmed-Mostaga/output/github-contribution-grid-snake-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/Zeyad-Ahmed-Mostaga/Zeyad-Ahmed-Mostaga/output/github-contribution-grid-snake.svg"/>
+</picture>
+
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7928CA,100:FF0080&height=48&section=header&text=%F0%9F%8E%93%20%20EDUCATION%20%26%20CERTS&fontSize=26&fontColor=ffffff&fontAlignY=58&fontAlign=32"/>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏛️ B.Sc. Computers & Artificial Intelligence
+**Beni-Suef National University** · `2022 – 2026`
+
+<img src="https://img.shields.io/badge/Major-AI_&_Data_Science-FF0080?style=flat-square&labelColor=1a1b27"/>
+<img src="https://img.shields.io/badge/GPA-3.58_/_4.0-00D9FF?style=flat-square&labelColor=1a1b27"/>
+<img src="https://img.shields.io/badge/🥉_Rank-3rd_in_Dept-FFD700?style=flat-square&labelColor=1a1b27"/>
+
+**Coursework:** `Machine Learning` `Deep Learning` `NLP` `Data Science` `Algorithms`
+
+</td>
+<td width="50%" valign="top">
+
+### 📜 Certifications
+
+<img src="https://img.shields.io/badge/✅_Deep_Learning_Specialization-DeepLearning.AI-0056D2?style=flat-square&labelColor=1a1b27"/>
+<br/>
+<img src="https://img.shields.io/badge/✅_Machine_Learning_Specialization-DeepLearning.AI-0056D2?style=flat-square&labelColor=1a1b27"/>
+<br/>
+<img src="https://img.shields.io/badge/✅_Generative_AI_with_LLMs-Coursera-0056D2?style=flat-square&labelColor=1a1b27"/>
+<br/>
+<img src="https://img.shields.io/badge/✅_NLP_in_TensorFlow-DeepLearning.AI-0056D2?style=flat-square&labelColor=1a1b27"/>
+<br/>
+<img src="https://img.shields.io/badge/✅_AI_&_Data_Science-DEPI_Egypt-FF0080?style=flat-square&labelColor=1a1b27"/>
+
+</td>
+</tr>
+</table>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF0080,50:7928CA,100:00D9FF&height=48&section=header&text=%F0%9F%A4%9D%20%20LET'S%20BUILD%20SOMETHING&fontSize=26&fontColor=ffffff&fontAlignY=58"/>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/zeyad-ahmed-ab9595250">
+<img src="https://img.shields.io/badge/💼_LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logoColor=white&labelColor=1a1b27"/></a>
+<a href="mailto:ziada00700@gmail.com">
+<img src="https://img.shields.io/badge/📧_Email-Say_Hello-EA4335?style=for-the-badge&logoColor=white&labelColor=1a1b27"/></a>
+<a href="https://github.com/Zeyad-Ahmed-Mostaga?tab=repositories">
+<img src="https://img.shields.io/badge/🚀_Projects-Explore-FF0080?style=for-the-badge&logoColor=white&labelColor=1a1b27"/></a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=4000&pause=1000&color=00D9FF&background=00000000&center=true&vCenter=true&width=700&lines=%22Building+AI+systems+that+don't+just+demo+well+—+they+ship+well.%22"/>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:7928CA,100:FF0080&height=140&section=footer"/>
 
 </div>
