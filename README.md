@@ -1,148 +1,116 @@
-<!--
-  Widget hosts (checked via web search, December 2026):
-  - github-readme-stats.vercel.app is paused, so both cards use the maintained fork, github-stats-extended.vercel.app.
-  - github-profile-trophy.vercel.app is disabled, so trophies use a third-party mirror, github-trophies.vercel.app.
-    Check that it loads in Preview. If it stays blank, delete the trophy block.
-  - Banner gradients use capsule-render presets 6,11,20. For exact palette colors, replace
-    "color=gradient&customColorList=6,11,20" with "color=0:1a1b27,50:7aa2f7,100:bb9af7".
--->
-
 <div align="center">
-
-<img width="100%" alt="Zeyad Ahmed, AI Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&animation=fadeIn&text=Zeyad%20Ahmed&fontSize=52&fontColor=ffffff&fontAlignY=34&desc=AI%20Engineer%20%7C%20Generative%20%26%20Agentic%20AI&descSize=18&descAlignY=56" />
-
-<a href="https://github.com/Zeyad-Ahmed-Mostaga">
-  <img alt="What I build" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=7DCFFF&center=true&vCenter=true&width=650&height=50&lines=Multi-agent+workflows+with+LangGraph;RAG+pipelines+with+hybrid+retrieval+and+reranking;Streaming+FastAPI+backends+for+LLM+apps;Fine-tuning+transformers+with+LoRA%2FPEFT" />
-</a>
-
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&animation=fadeIn&text=Zeyad%20Ahmed%20Mostafa&fontSize=50&fontColor=c0caf5&fontAlignY=36&desc=AI%20Engineer%20%7C%20LLM%20Systems%20%26%20RAG&descSize=20&descAlignY=58&descColor=7dcfff" alt="Zeyad Ahmed Mostafa — AI Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=900&color=7DCFFF&center=true&vCenter=true&width=650&height=110&repeat=true&lines=Building%20RAG%20Pipelines%20%26%20Multi-Agent%20LLM%20Systems;Fine-Tuning%20Transformers%20with%20LoRA%20%26%20PEFT;Taking%20Generative%20AI%20from%20Research%20to%20Production;Teaching%20Generative%20AI%20to%201%2C200%2B%20Students" alt="Engineering focus: RAG pipelines, multi-agent LLM systems, transformer fine-tuning, and generative AI education" />
 </div>
 
-I’m an AI Engineer in Cairo building LLM agents and retrieval systems, from document ingestion and reranking to streaming APIs and deployment. My recent work includes **VetVision AI**, a bilingual multi-agent veterinary platform, and an Arabic legal RAG assistant grounded in Egyptian law. I’ve also taught Generative AI and LangChain development as an instructor at EasyT.online.
+I’m **Zeyad Ahmed Mostafa**, an AI engineer based in Cairo, Egypt, working on RAG pipelines, LLM systems, and multi-agent workflows. My focus is taking generative AI from research and model adaptation—fine-tuning transformers with LoRA/PEFT—toward production use. I also teach generative AI and have taught **1,200+ students**.
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:7aa2f7,50:bb9af7,100:7dcfff&height=6" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=6&section=header" alt="" />
 
 ## Tech Stack
 
-<div align="center">
+<table width="100%">
+  <tr>
+    <th align="center" width="33.33%">Languages</th>
+    <th align="center" width="33.33%">Frameworks &amp; Libraries</th>
+    <th align="center" width="33.33%">Tools &amp; Infrastructure</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" />
+    </td>
+    <td align="center" valign="top">
+      <img src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="PyTorch" />
+    </td>
+    <td align="center" valign="top">
+      <img src="https://skillicons.dev/icons?i=docker,git,github,linux&theme=dark" alt="Docker, Git, GitHub, and Linux" />
+    </td>
+  </tr>
+</table>
 
-### Languages
+<p align="center"><strong>Engineering focus:</strong> RAG · Multi-Agent LLM Systems · Transformer Fine-Tuning · LoRA / PEFT</p>
 
-<img alt="Python" src="https://skillicons.dev/icons?i=py&theme=dark" />
-<br />
-<img alt="SQL" src="https://img.shields.io/badge/SQL-24283b?style=for-the-badge" />
-
-### Frameworks & Libraries
-
-<img alt="FastAPI, PyTorch, TensorFlow, scikit-learn" src="https://skillicons.dev/icons?i=fastapi,pytorch,tensorflow,sklearn&theme=dark" />
-<br /><br />
-<img alt="LangChain" src="https://img.shields.io/badge/LangChain-24283b?style=flat-square&logo=langchain&logoColor=7aa2f7" />
-<img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-24283b?style=flat-square&logo=langgraph&logoColor=bb9af7" />
-<img alt="DeepAgents" src="https://img.shields.io/badge/DeepAgents-24283b?style=flat-square" />
-<img alt="Hugging Face Transformers" src="https://img.shields.io/badge/Transformers-24283b?style=flat-square&logo=huggingface&logoColor=7dcfff" />
-<img alt="Pydantic" src="https://img.shields.io/badge/Pydantic-24283b?style=flat-square&logo=pydantic&logoColor=7aa2f7" />
-<img alt="SQLAlchemy" src="https://img.shields.io/badge/SQLAlchemy-24283b?style=flat-square&logo=sqlalchemy&logoColor=bb9af7" />
-<img alt="Pandas" src="https://img.shields.io/badge/Pandas-24283b?style=flat-square&logo=pandas&logoColor=7dcfff" />
-<img alt="NumPy" src="https://img.shields.io/badge/NumPy-24283b?style=flat-square&logo=numpy&logoColor=7aa2f7" />
-<img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-24283b?style=flat-square" />
-<img alt="LightGBM" src="https://img.shields.io/badge/LightGBM-24283b?style=flat-square" />
-
-### Tools & Infrastructure
-
-<img alt="Docker, Git" src="https://skillicons.dev/icons?i=docker,git&theme=dark" />
-<br /><br />
-<img alt="Qdrant" src="https://img.shields.io/badge/Qdrant-24283b?style=flat-square&logo=qdrant&logoColor=bb9af7" />
-<img alt="ChromaDB" src="https://img.shields.io/badge/ChromaDB-24283b?style=flat-square" />
-<img alt="LangSmith" src="https://img.shields.io/badge/LangSmith-24283b?style=flat-square" />
-<img alt="MCP" src="https://img.shields.io/badge/MCP-24283b?style=flat-square" />
-<img alt="n8n" src="https://img.shields.io/badge/n8n-24283b?style=flat-square&logo=n8n&logoColor=7dcfff" />
-<img alt="Docling" src="https://img.shields.io/badge/Docling-24283b?style=flat-square" />
-<img alt="LlamaParse" src="https://img.shields.io/badge/LlamaParse-24283b?style=flat-square" />
-
-</div>
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:7dcfff,50:7aa2f7,100:bb9af7&height=6" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:1a1b27,50:bb9af7,100:7dcfff&height=6&section=header" alt="" />
 
 ## Featured Projects
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>VetVision AI</h3>
-      <p>Bilingual multi-agent support for pet owners and veterinarians. A six-stage RAG pipeline over four knowledge bases reaches <b>0.9815 MRR</b>.</p>
-      <p>
-        <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-24283b?style=flat-square&logo=langgraph&logoColor=7aa2f7" />
-        <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-24283b?style=flat-square&logo=fastapi&logoColor=7dcfff" />
-        <img alt="Qdrant" src="https://img.shields.io/badge/Qdrant-24283b?style=flat-square&logo=qdrant&logoColor=bb9af7" />
-        <img alt="Docker" src="https://img.shields.io/badge/Docker-24283b?style=flat-square&logo=docker&logoColor=7aa2f7" />
-      </p>
-      <p><a href="https://github.com/Zeyad-Ahmed-Mostaga/vetvision-agents"><b>View repository →</b></a></p>
+      <h3>RAG Pipelines</h3>
+      <p>Retrieval-augmented LLM workflows that ground responses in retrieved context instead of relying solely on model weights.</p>
+      <img src="https://img.shields.io/badge/RAG-24283b?style=flat-square" alt="RAG" />
+      <img src="https://img.shields.io/badge/LLM%20Systems-24283b?style=flat-square" alt="LLM Systems" />
+      <img src="https://img.shields.io/badge/Retrieval-24283b?style=flat-square" alt="Retrieval" />
     </td>
     <td width="50%" valign="top">
-      <h3>Multi-Agent Content Studio</h3>
-      <p>A supervisor coordinates research and copywriting agents, with web search, call limits and a bounded review-and-revision loop.</p>
-      <p>
-        <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-24283b?style=flat-square&logo=langgraph&logoColor=7aa2f7" />
-        <img alt="Groq" src="https://img.shields.io/badge/Groq-24283b?style=flat-square" />
-        <img alt="Tavily" src="https://img.shields.io/badge/Tavily-24283b?style=flat-square" />
-        <img alt="LangSmith" src="https://img.shields.io/badge/LangSmith-24283b?style=flat-square" />
-      </p>
-      <p><a href="https://github.com/Zeyad-Ahmed-Mostaga/multi-agent-content-studio"><b>View repository →</b></a></p>
+      <h3>Multi-Agent LLM Systems</h3>
+      <p>Coordinated workflows where specialized agents handle distinct roles and work through larger tasks together.</p>
+      <img src="https://img.shields.io/badge/Multi-Agent-24283b?style=flat-square" alt="Multi-Agent" />
+      <img src="https://img.shields.io/badge/LLM%20Workflows-24283b?style=flat-square" alt="LLM Workflows" />
+      <img src="https://img.shields.io/badge/Orchestration-24283b?style=flat-square" alt="Orchestration" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Egyptian Law Assistant</h3>
-      <p>Source-grounded Arabic legal answers, using Arabic text normalization, legal-aware chunking, reranking and token streaming.</p>
-      <p>
-        <img alt="LangChain" src="https://img.shields.io/badge/LangChain-24283b?style=flat-square&logo=langchain&logoColor=7aa2f7" />
-        <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-24283b?style=flat-square&logo=fastapi&logoColor=7dcfff" />
-        <img alt="ChromaDB" src="https://img.shields.io/badge/ChromaDB-24283b?style=flat-square" />
-        <img alt="Cohere" src="https://img.shields.io/badge/Cohere-24283b?style=flat-square" />
-      </p>
-      <p><a href="https://github.com/Zeyad-Ahmed-Mostaga/egyptian-law-assistant"><b>View repository →</b></a></p>
+      <h3>LoRA / PEFT Fine-Tuning</h3>
+      <p>Parameter-efficient adaptation of transformer models, focusing on targeted model behavior without full-model retraining.</p>
+      <img src="https://img.shields.io/badge/Transformers-24283b?style=flat-square" alt="Transformers" />
+      <img src="https://img.shields.io/badge/LoRA-24283b?style=flat-square" alt="LoRA" />
+      <img src="https://img.shields.io/badge/PEFT-24283b?style=flat-square" alt="PEFT" />
     </td>
     <td width="50%" valign="top">
-      <h3>Arabic Text Summarization</h3>
-      <p>T5Gemma-2-270M fine-tuned by training 0.75% of its parameters, with a <b>+82% relative gain</b> in ROUGE-1 and ROUGE-L over zero-shot.</p>
-      <p>
-        <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-24283b?style=flat-square&logo=pytorch&logoColor=bb9af7" />
-        <img alt="Transformers" src="https://img.shields.io/badge/Transformers-24283b?style=flat-square&logo=huggingface&logoColor=7dcfff" />
-        <img alt="LoRA/PEFT" src="https://img.shields.io/badge/LoRA%2FPEFT-24283b?style=flat-square" />
-      </p>
-      <p><a href="https://github.com/Zeyad-Ahmed-Mostaga/Arabic-Summarizer-PEFT-LoRA"><b>View repository →</b></a></p>
+      <h3>Research-to-Production GenAI</h3>
+      <p>Engineering work centered on carrying generative AI beyond isolated experiments into usable LLM-powered workflows.</p>
+      <img src="https://img.shields.io/badge/Generative%20AI-24283b?style=flat-square" alt="Generative AI" />
+      <img src="https://img.shields.io/badge/Production-24283b?style=flat-square" alt="Production" />
+      <img src="https://img.shields.io/badge/LLM%20Systems-24283b?style=flat-square" alt="LLM Systems" />
     </td>
   </tr>
 </table>
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:bb9af7,50:7dcfff,100:7aa2f7&height=6" />
+<p align="center"><a href="https://github.com/Zeyad-Ahmed-Mostaga?tab=repositories">Browse my public repositories on GitHub</a></p>
 
-## GitHub Activity
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,50:7dcfff,100:7aa2f7&height=6&section=header" alt="" />
+
+## GitHub Dashboard
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=Zeyad-Ahmed-Mostaga&show_icons=true&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5&ring_color=7dcfff" alt="GitHub statistics for Zeyad Ahmed Mostafa" />
+    </td>
+    <td width="50%" align="center">
+      <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zeyad-Ahmed-Mostaga&layout=compact&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5" alt="Top languages used by Zeyad Ahmed Mostafa" />
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img width="100%" src="https://streak-stats.demolab.com?user=Zeyad-Ahmed-Mostaga&hide_border=true&background=1a1b27&ring=7aa2f7&fire=bb9af7&currStreakNum=7dcfff&sideNums=c0caf5&currStreakLabel=7dcfff&sideLabels=7aa2f7&dates=c0caf5" alt="GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Zeyad-Ahmed-Mostaga&bg_color=1a1b27&color=c0caf5&line=7aa2f7&point=7dcfff&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=Zeyad-Ahmed-Mostaga&theme=tokyonight&no-frame=true&no-bg=true&column=6&row=1&margin-w=10" alt="GitHub profile trophies" />
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=6&section=header" alt="" />
 
 <div align="center">
-
-<img width="49%" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=Zeyad-Ahmed-Mostaga&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" />
-<img width="41%" alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Zeyad-Ahmed-Mostaga&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5" />
-
-<br />
-
-<img width="70%" alt="GitHub streak" src="https://streak-stats.demolab.com?user=Zeyad-Ahmed-Mostaga&theme=tokyonight&hide_border=true&background=1a1b27&ring=7aa2f7&fire=bb9af7&currStreakLabel=7dcfff&sideLabels=c0caf5&currStreakNum=c0caf5&sideNums=c0caf5&dates=c0caf5" />
-
-<img width="100%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Zeyad-Ahmed-Mostaga&theme=tokyo-night&hide_border=true&bg_color=1a1b27&color=c0caf5&line=7aa2f7&point=7dcfff&area=true&area_color=bb9af7" />
-
-<img width="100%" alt="GitHub trophies" src="https://github-trophies.vercel.app/?username=Zeyad-Ahmed-Mostaga&theme=tokyonight&no-frame=true&row=1&margin-w=10" />
-
+  <h2>Contact</h2>
+  <a href="https://www.linkedin.com/in/zeyad-ahmed-ab9595250">
+    <img src="https://img.shields.io/badge/LinkedIn-24283b?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" alt="Connect on LinkedIn" />
+  </a>
+  <a href="mailto:ziada00700@gmail.com">
+    <img src="https://img.shields.io/badge/Email-24283b?style=for-the-badge&logo=gmail&logoColor=bb9af7" alt="Email Zeyad Ahmed Mostafa" />
+  </a>
+  <a href="https://github.com/Zeyad-Ahmed-Mostaga">
+    <img src="https://img.shields.io/badge/GitHub-24283b?style=for-the-badge&logo=github&logoColor=7dcfff" alt="GitHub profile" />
+  </a>
 </div>
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:7aa2f7,50:bb9af7,100:7dcfff&height=6" />
-
-## Contact
-
-<div align="center">
-
-<a href="https://linkedin.com/in/zeyad-ahmed-ab9595250"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-7aa2f7?style=for-the-badge&logo=linkedin&logoColor=1a1b27" /></a>
-<a href="mailto:ziada00700@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-bb9af7?style=for-the-badge&logo=gmail&logoColor=1a1b27" /></a>
-<a href="https://github.com/Zeyad-Ahmed-Mostaga"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-7dcfff?style=for-the-badge&logo=github&logoColor=1a1b27" /></a>
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=gradient&customColorList=6,11,20" />
-
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=gradient&customColorList=6,11,20" alt="" />
