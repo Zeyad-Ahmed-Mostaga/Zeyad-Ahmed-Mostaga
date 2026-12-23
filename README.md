@@ -1,155 +1,148 @@
+<!--
+  Widget hosts (checked via web search, December 2026):
+  - github-readme-stats.vercel.app is paused, so both cards use the maintained fork, github-stats-extended.vercel.app.
+  - github-profile-trophy.vercel.app is disabled, so trophies use a third-party mirror, github-trophies.vercel.app.
+    Check that it loads in Preview. If it stays blank, delete the trophy block.
+  - Banner gradients use capsule-render presets 6,11,20. For exact palette colors, replace
+    "color=gradient&customColorList=6,11,20" with "color=0:1a1b27,50:7aa2f7,100:bb9af7".
+-->
+
 <div align="center">
 
-# Zeyad Ahmed
-
-**AI Engineer** · Agentic AI · RAG · LLM Applications
+<img width="100%" alt="Zeyad Ahmed, AI Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&animation=fadeIn&text=Zeyad%20Ahmed&fontSize=52&fontColor=ffffff&fontAlignY=34&desc=AI%20Engineer%20%7C%20Generative%20%26%20Agentic%20AI&descSize=18&descAlignY=56" />
 
 <a href="https://github.com/Zeyad-Ahmed-Mostaga">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&height=40&lines=Building+multi-agent+systems+with+LangGraph;Designing+RAG+pipelines+that+actually+retrieve+well;Fine-tuning+models+with+LoRA+%2F+PEFT;Shipping+GenAI+from+notebook+to+Docker" alt="Typing SVG" />
+  <img alt="What I build" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=7DCFFF&center=true&vCenter=true&width=650&height=50&lines=Multi-agent+workflows+with+LangGraph;RAG+pipelines+with+hybrid+retrieval+and+reranking;Streaming+FastAPI+backends+for+LLM+apps;Fine-tuning+transformers+with+LoRA%2FPEFT" />
 </a>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/zeyad-ahmed-ab9595250">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:ziada00700@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<img src="https://img.shields.io/badge/Cairo,_Egypt-30363d?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
 
 </div>
 
-<br/>
+I’m an AI Engineer in Cairo building LLM agents and retrieval systems, from document ingestion and reranking to streaming APIs and deployment. My recent work includes **VetVision AI**, a bilingual multi-agent veterinary platform, and an Arabic legal RAG assistant grounded in Egyptian law. I’ve also taught Generative AI and LangChain development as an instructor at EasyT.online.
 
-## About
-
-I build LLM applications: multi-agent workflows, retrieval pipelines, and the FastAPI backends that serve them. I care about the unglamorous parts that decide whether a system works: chunking, reranking, evaluation, streaming, and observability.
-
-- 🎓 Final-year B.Sc. in Computers & AI (AI & Data Science), Beni-Suef National University. GPA 3.58/4.0, ranked 3rd in my department.
-- 🔭 Currently building agentic systems with LangGraph and improving retrieval quality in RAG.
-- 🌍 Working with **Arabic NLP**, including legal RAG and summarization fine-tuning.
-- 👨‍🏫 Former AI Instructor at EasyT.online. My courses were rated 5.0, 4.8, and 4.8.
-- 📫 Open to AI Engineer roles. The best way to reach me is by email or LinkedIn.
-
-<br/>
-
-## Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Zeyad-Ahmed-Mostaga/VetVision-AI">🐾 VetVision AI</a></h3>
-      Bilingual multi-agent veterinary platform built on LangGraph. <b>Vito</b> is a ReAct assistant for pet owners. <b>Vet Copilot</b> helps vets with clinical retrieval, patient records, and PDF reports.
-      <br/><br/>
-      <b>Result:</b> six-stage RAG pipeline (HyDE, dual retrieval, Cohere Rerank) with <b>0.9815 MRR</b>.
-      <br/><br/>
-      <sub><code>LangGraph</code> <code>FastAPI</code> <code>Qdrant</code> <code>Jina v3</code> <code>Docker</code> <code>HF Spaces</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Zeyad-Ahmed-Mostaga/Egyptian-Law-Assistant">⚖️ Egyptian Law Assistant</a></h3>
-      Arabic legal RAG system that answers from Egyptian legal documents, with source attribution. It uses Arabic text normalization and legal-aware chunking.
-      <br/><br/>
-      <b>Result:</b> async FastAPI backend with SSE token streaming, running LLaMA 3.3 70B on Groq.
-      <br/><br/>
-      <sub><code>LangChain</code> <code>ChromaDB</code> <code>Cohere</code> <code>Groq</code> <code>FastAPI</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Zeyad-Ahmed-Mostaga/Multi-Agent-Content-Studio">✍️ Multi-Agent Content Studio</a></h3>
-      Supervisor-based content pipeline. A LangChain Researcher and a custom LangGraph Copywriter coordinate through Command handoffs, shared state, and a bounded review-and-revision loop.
-      <br/><br/>
-      <b>Details:</b> Tavily search, middleware retries, tool-call limits, LangSmith tracing.
-      <br/><br/>
-      <sub><code>LangGraph</code> <code>Groq</code> <code>Tavily</code> <code>Pydantic</code> <code>LangSmith</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Zeyad-Ahmed-Mostaga/Arabic-Text-Summarization">📝 Arabic Summarization with T5Gemma-2</a></h3>
-      Fine-tuned T5Gemma-2-270M for Arabic summarization using LoRA/PEFT, training only <b>0.75%</b> of the parameters (5.9M).
-      <br/><br/>
-      <b>Result:</b> <b>+82%</b> relative gain in ROUGE-1 and ROUGE-L over the zero-shot baseline, checked with BERTScore and human evaluation.
-      <br/><br/>
-      <sub><code>Transformers</code> <code>PyTorch</code> <code>LoRA/PEFT</code> <code>ROUGE</code></sub>
-    </td>
-  </tr>
-</table>
-
-<sub>Also built: an AI customer-service agent for Max Pharma (LangGraph, n8n, WhatsApp Business API, voice input) and a telecom churn model (XGBoost, 96.4% accuracy, Streamlit dashboard).</sub>
-
-<br/>
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:7aa2f7,50:bb9af7,100:7dcfff&height=6" />
 
 ## Tech Stack
 
-**Core**
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,fastapi,docker,git,pytorch,tensorflow&theme=dark" alt="Core stack" />
+### Languages
 
-**Generative & Agentic AI**
+<img alt="Python" src="https://skillicons.dev/icons?i=py&theme=dark" />
+<br />
+<img alt="SQL" src="https://img.shields.io/badge/SQL-24283b?style=for-the-badge" />
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-30363d?style=flat-square)
-![Tool Calling](https://img.shields.io/badge/Tool_Calling-30363d?style=flat-square)
-![LangSmith](https://img.shields.io/badge/LangSmith-30363d?style=flat-square)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
+### Frameworks & Libraries
 
-**RAG & Retrieval**
+<img alt="FastAPI, PyTorch, TensorFlow, scikit-learn" src="https://skillicons.dev/icons?i=fastapi,pytorch,tensorflow,sklearn&theme=dark" />
+<br /><br />
+<img alt="LangChain" src="https://img.shields.io/badge/LangChain-24283b?style=flat-square&logo=langchain&logoColor=7aa2f7" />
+<img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-24283b?style=flat-square&logo=langgraph&logoColor=bb9af7" />
+<img alt="DeepAgents" src="https://img.shields.io/badge/DeepAgents-24283b?style=flat-square" />
+<img alt="Hugging Face Transformers" src="https://img.shields.io/badge/Transformers-24283b?style=flat-square&logo=huggingface&logoColor=7dcfff" />
+<img alt="Pydantic" src="https://img.shields.io/badge/Pydantic-24283b?style=flat-square&logo=pydantic&logoColor=7aa2f7" />
+<img alt="SQLAlchemy" src="https://img.shields.io/badge/SQLAlchemy-24283b?style=flat-square&logo=sqlalchemy&logoColor=bb9af7" />
+<img alt="Pandas" src="https://img.shields.io/badge/Pandas-24283b?style=flat-square&logo=pandas&logoColor=7dcfff" />
+<img alt="NumPy" src="https://img.shields.io/badge/NumPy-24283b?style=flat-square&logo=numpy&logoColor=7aa2f7" />
+<img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-24283b?style=flat-square" />
+<img alt="LightGBM" src="https://img.shields.io/badge/LightGBM-24283b?style=flat-square" />
 
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square)
-![Hybrid Search](https://img.shields.io/badge/Hybrid_Search-BM25_+_Vector-30363d?style=flat-square)
-![Reranking](https://img.shields.io/badge/Reranking-Cohere-39594D?style=flat-square)
-![HyDE](https://img.shields.io/badge/HyDE-30363d?style=flat-square)
-![RAG-Fusion](https://img.shields.io/badge/RAG--Fusion-30363d?style=flat-square)
-![Self-RAG](https://img.shields.io/badge/Self--RAG_/_CRAG-30363d?style=flat-square)
+### Tools & Infrastructure
 
-**ML, NLP & Fine-Tuning**
+<img alt="Docker, Git" src="https://skillicons.dev/icons?i=docker,git&theme=dark" />
+<br /><br />
+<img alt="Qdrant" src="https://img.shields.io/badge/Qdrant-24283b?style=flat-square&logo=qdrant&logoColor=bb9af7" />
+<img alt="ChromaDB" src="https://img.shields.io/badge/ChromaDB-24283b?style=flat-square" />
+<img alt="LangSmith" src="https://img.shields.io/badge/LangSmith-24283b?style=flat-square" />
+<img alt="MCP" src="https://img.shields.io/badge/MCP-24283b?style=flat-square" />
+<img alt="n8n" src="https://img.shields.io/badge/n8n-24283b?style=flat-square&logo=n8n&logoColor=7dcfff" />
+<img alt="Docling" src="https://img.shields.io/badge/Docling-24283b?style=flat-square" />
+<img alt="LlamaParse" src="https://img.shields.io/badge/LlamaParse-24283b?style=flat-square" />
 
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![LoRA](https://img.shields.io/badge/LoRA_/_PEFT-30363d?style=flat-square)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-189AB4?style=flat-square)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Arabic NLP](https://img.shields.io/badge/Arabic_NLP-30363d?style=flat-square)
+</div>
 
-<br/>
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:7dcfff,50:7aa2f7,100:bb9af7&height=6" />
 
-## GitHub Stats
+## Featured Projects
 
-<table>
+<table width="100%">
   <tr>
-    <td width="50%" align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Zeyad-Ahmed-Mostaga&show_icons=true&hide_border=true&bg_color=00000000&theme=tokyonight&count_private=true" />
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Zeyad-Ahmed-Mostaga&show_icons=true&hide_border=true&bg_color=00000000&count_private=true" />
-        <img width="100%" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Zeyad-Ahmed-Mostaga&show_icons=true&hide_border=true&bg_color=00000000&theme=tokyonight&count_private=true" />
-      </picture>
+    <td width="50%" valign="top">
+      <h3>VetVision AI</h3>
+      <p>Bilingual multi-agent support for pet owners and veterinarians. A six-stage RAG pipeline over four knowledge bases reaches <b>0.9815 MRR</b>.</p>
+      <p>
+        <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-24283b?style=flat-square&logo=langgraph&logoColor=7aa2f7" />
+        <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-24283b?style=flat-square&logo=fastapi&logoColor=7dcfff" />
+        <img alt="Qdrant" src="https://img.shields.io/badge/Qdrant-24283b?style=flat-square&logo=qdrant&logoColor=bb9af7" />
+        <img alt="Docker" src="https://img.shields.io/badge/Docker-24283b?style=flat-square&logo=docker&logoColor=7aa2f7" />
+      </p>
+      <p><a href="https://github.com/Zeyad-Ahmed-Mostaga/vetvision-agents"><b>View repository →</b></a></p>
     </td>
-    <td width="50%" align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Zeyad-Ahmed-Mostaga&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&theme=tokyonight" />
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Zeyad-Ahmed-Mostaga&layout=compact&langs_count=6&hide_border=true&bg_color=00000000" />
-        <img width="100%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zeyad-Ahmed-Mostaga&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&theme=tokyonight" />
-      </picture>
+    <td width="50%" valign="top">
+      <h3>Multi-Agent Content Studio</h3>
+      <p>A supervisor coordinates research and copywriting agents, with web search, call limits and a bounded review-and-revision loop.</p>
+      <p>
+        <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-24283b?style=flat-square&logo=langgraph&logoColor=7aa2f7" />
+        <img alt="Groq" src="https://img.shields.io/badge/Groq-24283b?style=flat-square" />
+        <img alt="Tavily" src="https://img.shields.io/badge/Tavily-24283b?style=flat-square" />
+        <img alt="LangSmith" src="https://img.shields.io/badge/LangSmith-24283b?style=flat-square" />
+      </p>
+      <p><a href="https://github.com/Zeyad-Ahmed-Mostaga/multi-agent-content-studio"><b>View repository →</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Egyptian Law Assistant</h3>
+      <p>Source-grounded Arabic legal answers, using Arabic text normalization, legal-aware chunking, reranking and token streaming.</p>
+      <p>
+        <img alt="LangChain" src="https://img.shields.io/badge/LangChain-24283b?style=flat-square&logo=langchain&logoColor=7aa2f7" />
+        <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-24283b?style=flat-square&logo=fastapi&logoColor=7dcfff" />
+        <img alt="ChromaDB" src="https://img.shields.io/badge/ChromaDB-24283b?style=flat-square" />
+        <img alt="Cohere" src="https://img.shields.io/badge/Cohere-24283b?style=flat-square" />
+      </p>
+      <p><a href="https://github.com/Zeyad-Ahmed-Mostaga/egyptian-law-assistant"><b>View repository →</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Arabic Text Summarization</h3>
+      <p>T5Gemma-2-270M fine-tuned by training 0.75% of its parameters, with a <b>+82% relative gain</b> in ROUGE-1 and ROUGE-L over zero-shot.</p>
+      <p>
+        <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-24283b?style=flat-square&logo=pytorch&logoColor=bb9af7" />
+        <img alt="Transformers" src="https://img.shields.io/badge/Transformers-24283b?style=flat-square&logo=huggingface&logoColor=7dcfff" />
+        <img alt="LoRA/PEFT" src="https://img.shields.io/badge/LoRA%2FPEFT-24283b?style=flat-square" />
+      </p>
+      <p><a href="https://github.com/Zeyad-Ahmed-Mostaga/Arabic-Summarizer-PEFT-LoRA"><b>View repository →</b></a></p>
     </td>
   </tr>
 </table>
 
-<br/>
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:bb9af7,50:7dcfff,100:7aa2f7&height=6" />
 
-## Education & Certifications
-
-**B.Sc. Computers & Artificial Intelligence**, Beni-Suef National University (2022 – 2026)
-Graduation project: VetVision, graded 100% / Excellent.
-
-DeepLearning.AI (Deep Learning, Machine Learning, Generative AI with LLMs, NLP in TensorFlow) · DataCamp Associate Data Scientist in Python · DEPI AI & Data Science · Udemy Deep Learning for NLP
-
-<br/>
+## GitHub Activity
 
 <div align="center">
-  <sub>If something here is useful or interesting, a ⭐ on the repo is always appreciated.</sub>
+
+<img width="49%" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=Zeyad-Ahmed-Mostaga&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" />
+<img width="41%" alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Zeyad-Ahmed-Mostaga&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5" />
+
+<br />
+
+<img width="70%" alt="GitHub streak" src="https://streak-stats.demolab.com?user=Zeyad-Ahmed-Mostaga&theme=tokyonight&hide_border=true&background=1a1b27&ring=7aa2f7&fire=bb9af7&currStreakLabel=7dcfff&sideLabels=c0caf5&currStreakNum=c0caf5&sideNums=c0caf5&dates=c0caf5" />
+
+<img width="100%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Zeyad-Ahmed-Mostaga&theme=tokyo-night&hide_border=true&bg_color=1a1b27&color=c0caf5&line=7aa2f7&point=7dcfff&area=true&area_color=bb9af7" />
+
+<img width="100%" alt="GitHub trophies" src="https://github-trophies.vercel.app/?username=Zeyad-Ahmed-Mostaga&theme=tokyonight&no-frame=true&row=1&margin-w=10" />
+
+</div>
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:7aa2f7,50:bb9af7,100:7dcfff&height=6" />
+
+## Contact
+
+<div align="center">
+
+<a href="https://linkedin.com/in/zeyad-ahmed-ab9595250"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-7aa2f7?style=for-the-badge&logo=linkedin&logoColor=1a1b27" /></a>
+<a href="mailto:ziada00700@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-bb9af7?style=for-the-badge&logo=gmail&logoColor=1a1b27" /></a>
+<a href="https://github.com/Zeyad-Ahmed-Mostaga"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-7dcfff?style=for-the-badge&logo=github&logoColor=1a1b27" /></a>
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=gradient&customColorList=6,11,20" />
+
 </div>
